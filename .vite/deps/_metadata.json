@@ -1,0 +1,103 @@
+{
+  "hash": "88c39fba",
+  "configHash": "49acd256",
+  "lockfileHash": "b5560e99",
+  "browserHash": "fbe7dcfb",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "6647d926",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "dadf284e",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.js",
+      "file": "react-router-dom.js",
+      "fileHash": "67993751",
+      "needsInterop": false
+    },
+    "@mui/material": {
+      "src": "../../node_modules/@mui/material/index.js",
+      "file": "@mui_material.js",
+      "fileHash": "b4671926",
+      "needsInterop": false
+    },
+    "@mui/material/styles": {
+      "src": "../../node_modules/@mui/material/styles/index.js",
+      "file": "@mui_material_styles.js",
+      "fileHash": "009e43b4",
+      "needsInterop": false
+    },
+    "@mui/icons-material/PictureAsPdf": {
+      "src": "../../node_modules/@mui/icons-material/PictureAsPdf.js",
+      "file": "@mui_icons-material_PictureAsPdf.js",
+      "fileHash": "68d51cfb",
+      "needsInterop": true
+    },
+    "@mui/icons-material/CloudDownload": {
+      "src": "../../node_modules/@mui/icons-material/CloudDownload.js",
+      "file": "@mui_icons-material_CloudDownload.js",
+      "fileHash": "b301e58d",
+      "needsInterop": true
+    },
+    "@mui/icons-material/Search": {
+      "src": "../../node_modules/@mui/icons-material/Search.js",
+      "file": "@mui_icons-material_Search.js",
+      "fileHash": "3df75c0d",
+      "needsInterop": true
+    },
+    "@mui/icons-material/KeyboardArrowUp": {
+      "src": "../../node_modules/@mui/icons-material/KeyboardArrowUp.js",
+      "file": "@mui_icons-material_KeyboardArrowUp.js",
+      "fileHash": "8506ba5f",
+      "needsInterop": true
+    },
+    "@mui/icons-material/KeyboardArrowDown": {
+      "src": "../../node_modules/@mui/icons-material/KeyboardArrowDown.js",
+      "file": "@mui_icons-material_KeyboardArrowDown.js",
+      "fileHash": "7d6f3847",
+      "needsInterop": true
+    },
+    "@mui/icons-material/ArrowBack": {
+      "src": "../../node_modules/@mui/icons-material/ArrowBack.js",
+      "file": "@mui_icons-material_ArrowBack.js",
+      "fileHash": "2cb7e730",
+      "needsInterop": true
+    },
+    "pdfjs-dist": {
+      "src": "../../node_modules/pdfjs-dist/build/pdf.js",
+      "file": "pdfjs-dist.js",
+      "fileHash": "4559a36b",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-2XTPMTFU": {
+      "file": "chunk-2XTPMTFU.js"
+    },
+    "chunk-MTAMKS4Z": {
+      "file": "chunk-MTAMKS4Z.js"
+    },
+    "chunk-4PYY7HK5": {
+      "file": "chunk-4PYY7HK5.js"
+    },
+    "chunk-GEI4L2QA": {
+      "file": "chunk-GEI4L2QA.js"
+    },
+    "chunk-GKC2JJRE": {
+      "file": "chunk-GKC2JJRE.js"
+    },
+    "chunk-UVNPGZG7": {
+      "file": "chunk-UVNPGZG7.js"
+    },
+    "chunk-OL46QLBJ": {
+      "file": "chunk-OL46QLBJ.js"
+    }
+  }
+}
